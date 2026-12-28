@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tool Tham Gia Tổng Tấn Công</string>
+    <string name="accessibility_label">Tool Tham Gia Tổng Tấn Công (Tự bấm)</string>
+    <string name="accessibility_description">Cho phép tool tự động bấm nút Tham gia, Nhận thưởng, Xác Nhận và cuộn màn hình trong game.</string>
+    <string name="notif_channel_name">Trạng thái Tool Tổng Tấn Công</string>
+</resources>

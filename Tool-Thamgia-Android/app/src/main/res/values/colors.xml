@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#FF0B1120</color>
+    <color name="card_bg">#FF111C33</color>
+    <color name="card_inner">#FF172542</color>
+    <color name="card_border">#FF243554</color>
+    <color name="text_primary">#FFF8FAFC</color>
+    <color name="text_muted">#FF94A3B8</color>
+    <color name="emerald">#FF10B981</color>
+    <color name="emerald_bg">#FF064E3B</color>
+    <color name="emerald_text_dark">#FF052E16</color>
+    <color name="red">#FFEF4444</color>
+    <color name="red_bg">#FF450A0A</color>
+    <color name="amber">#FFF59E0B</color>
+    <color name="amber_bg">#FF451A03</color>
+    <color name="sky">#FF38BDF8</color>
+    <color name="sky_bg">#FF0C4A6E</color>
+    <color name="console_bg">#FF060B16</color>
+</resources>
